@@ -1,0 +1,4 @@
+id_bus | bus_marka | gos_number | bus_count
+1			Scania		г567от13	4
+2			Liaz		т345кв77	3
+3			Man			м879он45	2
